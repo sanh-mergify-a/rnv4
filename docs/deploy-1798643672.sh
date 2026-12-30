@@ -1,4 +1,5 @@
 #!/bin/bash
+echo OUTSIDER LINE
 echo step 1 of the deploy
 echo step 2 of the deploy
 echo step 3 of the deploy
